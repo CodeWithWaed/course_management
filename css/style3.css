@@ -1,0 +1,142 @@
+* {
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+}
+
+.container {
+     width: 90%;
+     max-width: 1200px;
+     margin: auto;
+}
+
+body {
+     background-color: #F4F7F6;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* header start */
+
+header {
+     background-color: #1A365D;
+     padding: 18px 0;
+     width: 100%;
+     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+nav {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     color: whitesmoke;
+}
+
+nav ul {
+     list-style-type: none;
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     gap: 30px;
+}
+
+nav ul a {
+     text-decoration: none;
+     color: whitesmoke;
+     font-size: 18px;
+     font-weight: bold;
+     transition: 0.3s;
+}
+
+nav button {
+     margin-top: 10px;
+     font-size: 18px;
+     font-weight: 20px;
+     padding: 6px 20px;
+     transition: 0.3s;
+     border-radius: 4px;
+     border: 1px solid gainsboro;
+     color: #1A365D;
+}
+
+nav button:hover {
+     background-color: #8191ad;
+     cursor: pointer;
+}
+
+main {
+     padding: 120px;
+}
+
+main h2 {
+     text-align: center;
+     font-size: xx-large;
+     font-weight: 40px;
+     margin-bottom: 40px;
+}
+
+.head img {
+     width: 488px;
+     height: 380px;
+     object-fit: cover;
+     border-radius: 12px 12px 0 0;
+}
+
+.courses-contact {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-wrap: wrap;
+     margin: 20px;
+}
+
+.courses {
+     margin: 20px;
+     width: 492px;
+     height: 480px;
+     border: 1px solid gainsboro;
+     border-radius: 15px;
+     background-color: #E0E8F7;
+     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.body {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+}
+
+.body h3 {
+     font-size: medium;
+     text-align: center;
+     font-size: 22px;
+     margin-top: 5px;
+     color: #1A365D;
+}
+
+.body button {
+     margin-top: 10px;
+     font-size: 15px;
+     padding: 6px 20px;
+     transition: 0.3s;
+     border-radius: 4px;
+     border: 1px solid gainsboro;
+}
+
+.body button:hover {
+     background-color: #8191ad;
+     cursor: pointer;
+}
+
+footer {
+     background-color: #1A365D;
+     padding: 22px;
+     position: fixed;
+     bottom: 0;
+     left: 0;
+     width: 100%;
+}
+
+.copy p {
+     text-align: center;
+     color: whitesmoke;
+}
