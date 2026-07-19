@@ -14,4 +14,4 @@ A web-based platform for managing and browsing educational courses.
 - Browse Available Courses
 - Course Details
 - Start Learning
-- Responsive User Interface
+
